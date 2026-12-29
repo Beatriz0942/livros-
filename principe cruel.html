@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Príncipe Cruel</title>
+    <style>
+        body {
+            background-color: rgb(214, 214, 214);
+            margin: 0;
+            font-family: Arial, sans-serif; 
+            display: flex;
+            flex-direction: column; /* Empilha o header em cima e o conteúdo embaixo */
+            align-items: center;     
+            min-height: 100vh;       
+            box-sizing: border-box;
+        }
+
+        header {
+            width: 100%;
+            background-color: rgb(181, 181, 181);
+            color: white;
+            text-align: center;
+            padding: 30px; /* Padronizado com as outras páginas */
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        .conteudo-container {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 30px;           
+            max-width: 800px;    
+            width: 100%;
+            margin: auto; /* Centraliza verticalmente no espaço restante */
+            padding: 20px; /* Mantém margem de segurança nas laterais */
+            box-sizing: border-box;
+        }
+
+        .capa-livro {
+            width: 300px;      
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(120, 30, 120, 0.3);
+            flex-shrink: 0;      
+        }
+
+        .alert {
+            background-color: rgb(181, 181, 181);
+            color: rgb(250, 244, 244);             
+            padding: 30px;        
+            text-align: justify; 
+            font-size: 16px;      
+            border-radius: 10px;  
+            flex-grow: 1;     
+            box-sizing: border-box;  
+        }
+
+        .alert-heading {
+            font-size: 28px;
+            margin: 0 0 15px 0;
+            text-align: center;  
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid rgba(250, 244, 244, 0.3);
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Livros</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="livros.html">Livros</a>
+        </nav>
+    </header>  
+
+    <div class="conteudo-container">
+        <img class="capa-livro" src="imagens/principe cruel.jpg" alt="Capa do Livro O Príncipe Cruel">
+        
+        <div class="alert" role="alert">
+            <h4 class="alert-heading">PRÍNCIPE CRUEL</h4>
+            <hr>
+            <p style="margin: 0; line-height: 1.5;">
+                O Príncipe Cruel, primeiro volume da trilogia O Povo do Ar escrita por Holly Black e publicada no Brasil pela Editora Galera Record, é um dos maiores fenômenos modernos da fantasia e do subgênero romantasy. A história acompanha Jude Duarte, uma garota humana que, após ter os pais assassinados, é levada junto com as irmãs para viver no Reino das Fadas.<br> 
+                Sendo mortal em um mundo de seres imortais, cruéis e que desprezam os humanos, Jude precisa aprender a ser mais implacável do que eles para sobreviver, batendo de frente com o príncipe Cardan Greenbriar, o filho mais jovem, arrogante e sádico do Grande Rei.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casas de Hogwarts</title>
+    <style>
+        body {
+            background-color: rgb(2, 25, 36);
+            margin: 0;
+            font-family: Arial, sans-serif; 
+            display: flex;
+            flex-direction: column; /* Empilha o header em cima e a imagem embaixo */
+            align-items: center;     
+            min-height: 100vh;       
+            box-sizing: border-box;
+        }
+
+        header {
+            width: 100%;
+            background-color:rgb(0, 99, 141);
+            color: white;
+            text-align: center;
+            padding: 30px; /* Padronizado com as outras páginas */
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        .capa-livro {
+            width: 550px; 
+            max-width: calc(100% - 40px); /* Garante margem lateral em telas pequenas */
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(120, 30, 120, 0.3);
+            flex-shrink: 0;
+            margin: auto; /* Centraliza a imagem no espaço abaixo do header */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Livros</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="livros.html">Livros</a>
+        </nav>
+    </header>
+
+    <img class="capa-livro" src="imagens/casas hp.jpg" alt="Casas de Hogwarts">
+</body>
+</html>

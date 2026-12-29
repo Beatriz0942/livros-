@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostando no Amor</title>
+    <style>
+        body {
+            background-color: rgb(0, 237, 150);
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column; /* Coloca o header em cima e o conteúdo embaixo */
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        header {
+            width: 100%;
+            background-color: rgb(255, 121, 146);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        .conteudo-container {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 30px;
+            max-width: 800px;
+            width: 100%;
+            margin: auto; /* Centraliza o bloco verticalmente no espaço restante */
+            padding: 20px; /* Mantém o respiro nas laterais em telas menores */
+            box-sizing: border-box;
+        }
+
+        .capa-livro {
+            width: 300px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(120, 30, 120, 0.3);
+            flex-shrink: 0;
+        }
+
+        .alert {
+            background-color: rgb(255, 121, 146);
+            color: rgb(250, 244, 244);
+            padding: 30px;
+            text-align: justify;
+            font-size: 16px;
+            border-radius: 10px;
+            flex-grow: 1;
+            box-sizing: border-box;
+        }
+
+        .alert-heading {
+            font-size: 28px;
+            margin: 0 0 15px 0;
+            text-align: center;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid rgba(250, 244, 244, 0.3);
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Livros</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="livros.html">Livros</a>
+        </nav>
+    </header>
+
+    <div class="conteudo-container">
+        <img class="capa-livro" src="imagens/apostando no amor.jpg" alt="Capa do Livro 1">
+        <div class="alert" role="alert">
+            <h4 class="alert-heading">APOSTANDO NO AMOR</h4>
+            <hr>
+            <p style="margin: 0; line-height: 1.5;">
+                Apostando no Amor, de Lynn Painter, é uma comédia romântica leve, divertida e altamente viciante. O livro utiliza clichês amados pelos leitores para criar uma leitura rápida que prende do início ao fim.<br>
+                Apostando no Amor (cujo título original em inglês é Betting on You) acompanha a jornada de Bailey Mitchell, uma jovem cética em relação ao amor após o divórcio doloroso de seus pais, e Charlie Sampson, um rapaz sarcástico que esconde suas próprias inseguranças atrás de piadas.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

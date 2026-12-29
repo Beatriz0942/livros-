@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aoife e Joey</title>
+
+    <style>
+
+        body {
+            background-color: #d9e1f1;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+        header {
+            width: 100%;
+            background-color:#ad0517;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* CONTEÚDO */
+        .conteudo-container {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 30px;
+            max-width: 800px;
+            width: calc(100% - 40px);
+            margin: 50px auto;
+        }
+
+        /* CAPA DO LIVRO */
+        .capa-livro {
+            width: 300px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(139, 0, 58, 0.3);
+            flex-shrink: 0;
+        }
+
+        /* TEXTO */
+        .alert {
+            background-color:#ad0517;
+            color: rgb(250, 244, 244);
+            padding: 30px;
+            text-align: justify;
+            font-size: 16px;
+            border-radius: 10px;
+            flex-grow: 1;
+            box-sizing: border-box;
+        }
+
+        .alert-heading {
+            font-size: 28px;
+            margin: 0 0 15px;
+            text-align: center;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid rgba(250, 244, 244, 0.3);
+            margin: 15px 0;
+        }
+
+        /* CELULAR */
+        @media (max-width: 650px) {
+            .conteudo-container {
+                flex-direction: column;
+            }
+
+            .capa-livro {
+                width: 220px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>Livros</h1>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="livros.html">Livros</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTEÚDO -->
+    <div class="conteudo-container">
+
+        <img class="capa-livro"
+             src="imagens/patinando.jpg"
+             alt="Capa do livro">
+
+        <div class="alert">
+
+            <h4 class="alert-heading">PATINANDO NO AMOR</h4>
+
+            <hr>
+
+            <p style="margin: 0; line-height: 1.5;">
+               
+Patinando no Amor, de Lynn Painter, conta a história de Dani e Alec, dois amigos de infância que se afastaram depois que ela foi embora. Anos depois, eles se reencontram quando Dani volta para Minnesota. Alec agora é um famoso jogador de hóquei, e os dois acabam fingindo estar em um relacionamento. Porém, entre lembranças, desentendimentos e sentimentos antigos, o namoro falso pode se transformar em algo verdadeiro. 
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

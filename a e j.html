@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aoife e Joey</title>
+
+    <style>
+
+        body {
+            background-color: black;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+        header {
+            width: 100%;
+            background-color:rgb(105, 0, 44);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* CONTEÚDO */
+        .conteudo-container {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 30px;
+            max-width: 800px;
+            width: calc(100% - 40px);
+            margin: 50px auto;
+        }
+
+        /* CAPA DO LIVRO */
+        .capa-livro {
+            width: 300px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(139, 0, 58, 0.3);
+            flex-shrink: 0;
+        }
+
+        /* TEXTO */
+        .alert {
+            background-color: rgb(105, 0, 44);
+            color: rgb(250, 244, 244);
+            padding: 30px;
+            text-align: justify;
+            font-size: 16px;
+            border-radius: 10px;
+            flex-grow: 1;
+            box-sizing: border-box;
+        }
+
+        .alert-heading {
+            font-size: 28px;
+            margin: 0 0 15px;
+            text-align: center;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid rgba(250, 244, 244, 0.3);
+            margin: 15px 0;
+        }
+
+        /* CELULAR */
+        @media (max-width: 650px) {
+            .conteudo-container {
+                flex-direction: column;
+            }
+
+            .capa-livro {
+                width: 220px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>Livros</h1>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="livros.html">Livros</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTEÚDO -->
+    <div class="conteudo-container">
+
+        <img class="capa-livro"
+             src="imagens/joey e aoife.jpg"
+             alt="Capa do livro">
+
+        <div class="alert">
+
+            <h4 class="alert-heading">JOEY E AOIFE</h4>
+
+            <hr>
+
+            <p style="margin: 0; line-height: 1.5;">
+                Joey é um garoto fechado e temperamental que carrega muitas responsabilidades familiares e enfrenta problemas pessoais. Aoife é uma garota alegre, extrovertida, determinada e cheia de personalidade.
+
+                <br><br>
+
+                Os dois se conhecem ainda jovens e desenvolvem uma amizade cheia de provocações e sentimentos. Mesmo apaixonada, Aoife precisa lidar com a dificuldade de Joey em aceitar que merece ser amado. Ela se torna seu apoio nos momentos mais difíceis, enquanto Joey aprende a confiar nela e a enfrentar seus próprios problemas.
+
+                <br><br>
+
+                Livros: Saving 6 e Redeeming 6.
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

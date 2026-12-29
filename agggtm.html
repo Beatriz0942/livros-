@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGGGTM</title>
+
+    <style>
+        body {
+            background-color: rgba(26, 29, 188, 0.714);
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            width: 100%;
+            background-color: rgba(25, 55, 95, 0.822);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        .conteudo-container {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 30px;
+            max-width: 800px;
+            width: calc(100% - 40px);
+            margin: 50px auto;
+        }
+
+        .capa-livro {
+            width: 300px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(120, 30, 120, 0.3);
+            flex-shrink: 0;
+        }
+
+        .alert {
+            background-color: rgba(25, 55, 95, 0.822);
+            color: rgb(250, 244, 244);
+            padding: 30px;
+            text-align: justify;
+            font-size: 16px;
+            border-radius: 10px;
+            flex-grow: 1;
+            box-sizing: border-box;
+        }
+
+        .alert-heading {
+            font-size: 28px;
+            margin: 0 0 15px 0;
+            text-align: center;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid rgba(250, 244, 244, 0.3);
+            margin: 15px 0;
+        }
+
+        @media (max-width: 650px) {
+            .conteudo-container {
+                flex-direction: column;
+            }
+
+            .capa-livro {
+                width: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Livros</h1>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="livros.html">Livros</a>
+        </nav>
+    </header>
+
+    <div class="conteudo-container">
+
+        <img class="capa-livro" src="imagens/melhor livro do mundo.jpg" alt="Capa de Manual de Assassinato para Boas Garotas">
+
+        <div class="alert" role="alert">
+            <h4 class="alert-heading">MANUAL DE ASSASSINATO PARA BOAS GAROTAS</h4>
+
+            <hr>
+
+            <p style="margin: 0; line-height: 1.5;">
+                Manual de Assassinato para Boas Garotas, livro de estreia de Holly Jackson, lançado no Brasil pela Editora Intrínseca, é um dos maiores fenômenos mundiais do suspense infantojuvenil (Young Adult).
+
+                A história acompanha Pippa Fitz-Amobi (Pip), uma estudante de 17 anos que decide investigar por conta própria um assassinato ocorrido há cinco anos em sua pequena cidade, usando o caso como tema de seu projeto escolar. O crime parecia resolvido: a garota popular Andie Bell teria sido morta pelo namorado, Sal Singh, que teria se suicidado em seguida. No entanto, Pip conhecia Sal e se recusa a acreditar que ele era um assassino.
+
+                Particularmente, é um dos melhores livros que já li! A história é muito bem escrita e você não desconfia do culpado em nenhum momento.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>

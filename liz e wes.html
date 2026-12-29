@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melhor que nos Filmes</title>
+    <style>
+        body {
+            background-color: rgb(255, 248, 122);
+            margin: 0;
+            font-family: Arial, sans-serif; 
+            display: flex;
+            flex-direction: column; /* Empilha o header em cima e o conteúdo embaixo */
+            align-items: center;     
+            min-height: 100vh;       
+            box-sizing: border-box;
+        }
+
+        header {
+            width: 100%;
+            background-color:rgb(75, 198, 251);
+            color: white;
+            text-align: center;
+            padding: 30px; /* Padronizado com as outras páginas */
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        .conteudo-container {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 30px;           
+            max-width: 800px;    
+            width: 100%;
+            margin: auto; /* Centraliza verticalmente no espaço restante */
+            padding: 20px; /* Mantém margem de segurança nas laterais */
+            box-sizing: border-box;
+        }
+
+        .capa-livro {
+            width: 300px;      
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(120, 30, 120, 0.3);
+            flex-shrink: 0;      
+        }
+
+        .alert {
+            background-color: rgb(75, 198, 251);
+            color: rgb(250, 244, 244);             
+            padding: 30px;        
+            text-align: justify; 
+            font-size: 16px;      
+            border-radius: 10px;  
+            flex-grow: 1;     
+            box-sizing: border-box;  
+        }
+
+        .alert-heading {
+            font-size: 28px;
+            margin: 0 0 15px 0;
+            text-align: center;  
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid rgba(250, 244, 244, 0.3);
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Livros</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="livros.html">Livros</a>
+        </nav>
+    </header>   
+
+    <div class="conteudo-container">
+        <img class="capa-livro" src="imagens/liz e wes.jpg" alt="Capa do Livro Melhor que nos Filmes">
+        
+        <div class="alert" role="alert">
+            <h4 class="alert-heading">MELHOR QUE NOS FILMES</h4>
+            <p style="text-align: center; font-weight: bold; margin-bottom: 10px;">E NÃO É COMO NOS FILMES</p>
+            <hr>
+            <p style="margin: 0; line-height: 1.5;">
+                É uma saga com dois livros até o momento.<br> 
+                O primeiro livro narra sobre a vida de Liz Buxbaum, uma adolescente romântica inveterada, obcecada por comédias românticas dos anos 1990 e 2000. Ela perdeu a mãe muito cedo e usa esses filmes como uma forma de se conectar com as memórias dela. Liz passa a vida esperando pelo seu próprio momento cinematográfico de "felizes para sempre". Wes Bennet é seu vizinho que ajuda ela a conquistar o seu amado crush de infância. Liz consegue o tão sonhado encontro no baile de formatura com Michael. Porém, ela percebe que a química real e o amor de verdade não estavam nos planos ensaiados, mas sim nos momentos espontâneos com Wes. O livro termina com a clássica declaração de amor e os dois juntos.<br><br>
+                No segundo livro, Wes e Liz foram para universidades diferentes. Após uma tragédia familiar na vida de Wes, ele se afasta emocionalmente de Liz e termina o namoro de forma abrupta para protegê-la de sua própria dor. Liz fica com o coração partido e tenta seguir em frente. Após muitos desentendimentos, conversas sinceras e o amadurecimento de ambos, Liz perdoa Wes. Eles redescobrem a conexão única que possuem e reatam o relacionamento, agora mais maduros e preparados para os desafios do mundo adulto.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
